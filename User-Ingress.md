@@ -40,6 +40,7 @@ Similar to project invites, the landing page should check with the server for ca
 
 ```typescript
 {
+  inviteId: number,
   surveyId: number,
   projectInviteToken?: jwt,
   /** For customizing contact forms */
