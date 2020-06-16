@@ -25,7 +25,7 @@ Tokens should have a reasonable expiration, say 60 days.
 While the client can independently verify the jwt token's validity, the client can't verify that the invitation hasn't been deleted/revoked by the admin, or whether it has already been used. Instead the client should call `isValidProjectInvite(token)`.
 
 # Visiting the Project Page
-![Visiting the project page state diagram](https://user-images.githubusercontent.com/511063/83918055-d01a3700-a72c-11ea-9855-f185b9c797a1.png)
+![Visiting the project page state diagram](https://user-images.githubusercontent.com/511063/84806411-7b8f7b00-afba-11ea-864a-87f1406b4f6e.png)
 
 Checking whether a user is authorized to view a project is simply a matter of looking for errors when requesting `currentProject`.
 
