@@ -1,7 +1,7 @@
 User ingress into SeaSketch has to consider user authentication with auth0 as well as project and survey invites which are represented as json web tokens.
 
 # Project Invites
-![Project Invites State Diagram](https://user-images.githubusercontent.com/511063/83918047-cdb7dd00-a72c-11ea-8493-0641761ce883.png)
+![Project Invites State Diagram](https://user-images.githubusercontent.com/511063/86188391-54c16080-baf3-11ea-9955-f8f7149c1877.png)
 
 Users follow links from project invite emails to a specific landing page on SeaSketch for handling. In order for the flow to proceed, the invite needs the following information encoded:
 
@@ -25,7 +25,7 @@ Tokens should have a reasonable expiration, say 60 days.
 While the client can independently verify the jwt token's validity, the client can't verify that the invitation hasn't been deleted/revoked by the admin, or whether it has already been used. Instead the client should call `isValidProjectInvite(token)`.
 
 # Visiting the Project Page
-![Visiting the project page state diagram](https://user-images.githubusercontent.com/511063/84809906-7254dd00-afbf-11ea-997e-c7e59f270e77.png)
+![Visiting the project page state diagram](https://user-images.githubusercontent.com/511063/86188415-6acf2100-baf3-11ea-80eb-ef865bf26ad5.png)
 
 Checking whether a user is authorized to view a project is simply a matter of looking for errors when requesting `currentProject`.
 
