@@ -1,7 +1,7 @@
 User ingress into SeaSketch has to consider user authentication with auth0 as well as project and survey invites which are represented as json web tokens.
 
 # Project Invites
-![Project Invites State Diagram](https://user-images.githubusercontent.com/511063/86188391-54c16080-baf3-11ea-9955-f8f7149c1877.png)
+![Project Invites](https://user-images.githubusercontent.com/511063/87796076-bf65e200-c7fd-11ea-8f2b-1fa810f9a46f.png)
 
 Users follow links from project invite emails to a specific landing page on SeaSketch for handling. In order for the flow to proceed, the invite needs the following information encoded:
 
@@ -25,12 +25,12 @@ Tokens should have a reasonable expiration, say 60 days.
 While the client can independently verify the jwt token's validity, the client can't verify that the invitation hasn't been deleted/revoked by the admin, or whether it has already been used. Instead the client should call `isValidProjectInvite(token)`.
 
 # Visiting the Project Page
-![Visiting the project page state diagram](https://user-images.githubusercontent.com/511063/86188415-6acf2100-baf3-11ea-80eb-ef865bf26ad5.png)
+![Project Page Ingress](https://user-images.githubusercontent.com/511063/87796090-c1c83c00-c7fd-11ea-9495-baba5d94388f.png)
 
 Checking whether a user is authorized to view a project is simply a matter of looking for errors when requesting `currentProject`.
 
 # Survey invites
-![Survey invites state diagram](https://user-images.githubusercontent.com/511063/83918056-d14b6400-a72c-11ea-806e-6d0d52635f0a.png)
+![Survey Ingress](https://user-images.githubusercontent.com/511063/87796097-c391ff80-c7fd-11ea-9e71-aae60fbde349.png)
 
 Survey invites differ from project invites in that they can be included in requests to the GraphQL API in the `x-survey-invite` header to gain access to content without logging in.
 
