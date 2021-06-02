@@ -1,1 +1,1 @@
-![User and survey invite management diagram](https://user-images.githubusercontent.com/511063/87796225-eb816300-c7fd-11ea-964f-87e25f85043c.png)
+![User and survey invite management diagram](https://user-images.githubusercontent.com/511063/120561722-ec8d9580-c3b9-11eb-80de-15ddd9a1e594.png)
