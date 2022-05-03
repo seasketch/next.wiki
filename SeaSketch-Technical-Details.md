@@ -12,7 +12,7 @@ SeaSketch is [open-source licensed](https://github.com/seasketch/next/blob/maste
 
 ## Client Application
 
-* The SeaSketch client is a [React](https://reactjs.org/) application written in the [Typescript](https://www.typescriptlang.org/).
+* The SeaSketch client is a [React](https://reactjs.org/) application written in [Typescript](https://www.typescriptlang.org/).
 * [Apollo Client](https://www.apollographql.com/docs/react/) is used to fetch data from the GraphQL API
 * [mapbox-gl-js](https://github.com/mapbox/mapbox-gl-js) is used as the mapping client, and we've developed extensions to support data services from other providers such as Esri.
 * Users are expected to access SeaSketch using an evergreen browser such as Chrome, Safari, Firefox, or MS Edge.
