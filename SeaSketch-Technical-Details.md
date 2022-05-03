@@ -7,7 +7,7 @@ SeaSketch is [open-source licensed](https://github.com/seasketch/next/blob/maste
 * SeaSketch is hosted on Amazon Web Services. The deployment is managed using an [infrastructure-as-code implementation](https://github.com/seasketch/next/tree/master/packages/infra) using AWS CDK.
 * Authentication services are provided by [Auth0](https://auth0.com/). Project administrators have multiple options for managing access to their projects, including access control lists and email invites.
 * Application data is stored in a PostgreSQL database.
-* SeaSketch exposes a [GraphQL API](https://github.com/seasketch/next/tree/master/packages/api) for communicating with clients. This API is supported by a Node.js server utilizing [Postgraphile](https://www.graphile.org/postgraphile/). The services is hosted by multiple containers on AWS ECS for redundancy and to support zero-downtime deployments.
+* SeaSketch exposes a [GraphQL API](https://github.com/seasketch/next/tree/master/packages/api) for communicating with clients. This API is supported by a Node.js server utilizing [Postgraphile](https://www.graphile.org/postgraphile/). These services are hosted by multiple containers on AWS ECS for redundancy and to support zero-downtime deployments.
 * Compute intensive tasks are offloaded to AWS Lambda services to avoid contention with GraphQL API requests.
 
 ## Client Application
