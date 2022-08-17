@@ -9,6 +9,7 @@ When joining a project, users must provide a name, and optionally an email addre
 Users should be prompted to share profile information with a project only when appropriate. Some visitors may just be "browsing" to determine what SeaSketch can do. Others may not want to share their information. Below is a list of common scenarios where users should be prompted.
 
   * User is visiting the project homepage after following an invite. They should be immediately encouraged to share their profile information. If their invite includes group or admin privileges they should be warned that not participating means they will not receive these permissions.
+  * User registering a new account from a particular project. It can be assumed then that they probably are only joining SeaSketch to participate in that project.
   * When viewing the map list, overlayers, or sketching tools, if there is content that is limited to admins or certain user groups then a _subtle_ prompt should encourage users to join the project to potentially gain access.
   * Forums should get a similar subtle prompt, and posting should be blocked entirely until the user is a participant.
   * Attempting to access the admin interface. The admin link should be shown normally, but if they are not sharing profile information the link should go to the "join project page". This should be implemented as a redirect so that any admin page goes there.
