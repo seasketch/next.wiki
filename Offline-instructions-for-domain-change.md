@@ -1,4 +1,4 @@
-The newest version of SeaSketch is now available from www.seasketch.org, rather than the older https://next.seasket.ch domain that was used for beta testing. Most users should start using the new url, but users conducting offline surveys may need to access SeaSketch using the old url for a limited amount of time.
+The newest version of SeaSketch is now available from www.seasketch.org, rather than the older https://next.seasket.ch domain that was used for beta testing. Most people should start using the new url, but facilitators conducting offline surveys may need to access SeaSketch using the old url for a limited amount of time.
 
 ### Instructions for offline survey facilitators
 
