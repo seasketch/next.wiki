@@ -36,7 +36,7 @@ loop
 end
 Lambda->>R2: Stores outputs (pmtiles, etc)
 Lambda->>W: Returns status, resources, metadata, and geostats
-W->>D: Creates table of contents items in DB
+W->>D: Creates data_layer, data_source, and table_of_contents_items
 loop
     Client-->>G: UploadManager polls for upload processing state
 end
