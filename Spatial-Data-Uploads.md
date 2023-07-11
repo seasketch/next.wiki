@@ -6,6 +6,7 @@ SeaSketch uses a system similar to [Felt](https://felt.com/blog/upload-anything)
   * Transforms it into cloud-native visualization formats such as PMTiles or plain geojson if small enough
   * Stores both the original upload and a "canonical" representation that can be converted to other forms to support data export and download
   * Extracts metadata from files to support metadata viewing (markdown) and styling (mapbox-geostats/tilejson)
+  * Assigns a default cartographic style, ideally using metadata to pick from a set of appropriate templates
   * Monitors size of datasets uploaded and enforces a limit on upload size and total uploaded bytes on a per-project basis.
   * Keeps data private and only accessible from www.seasketch.org
   * Deletes data representations from cloud storage if deleted from a project
