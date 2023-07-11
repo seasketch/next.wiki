@@ -42,3 +42,16 @@ end
 G-->>Client: receives upload status
 Client->>G: Fetches new table of contents
 ```
+
+## Resources Created
+
+The upload system stores spatial data in Cloudflare R2 (previously AWS Cloudfront). It stores the original upload + several derivative resources depending on type. This includes:
+
+  * The original upload (supported types are currently shapefile, geojson, flatgeobuf, and geotiff)
+  * A canonical form that can be processed into data visualization products and other exports.
+    * For vector this is flatgeobuf
+    * For raster this is geotif
+  * The visualization product. PMTiles for large vector and raster data, and geojson for < 1MB geojson files.
+
+Each resource should go in a data_source_resources table which includes it's location, file size, and type. These "resources" are the primary output of the tiling lambda process.
+
