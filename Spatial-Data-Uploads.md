@@ -1,5 +1,18 @@
 SeaSketch uses a system similar to [Felt](https://felt.com/blog/upload-anything) to enable spatial data uploads, converting them to pmtiles for storage and hosting.
 
+## What this system does
+
+  * Accepts uploaded spatial data, informing the user of progress towards ingest into their SeaSketch project
+  * Transforms it into cloud-native visualization formats such as PMTiles or plain geojson if small enough
+  * Stores both the original upload and a "canonical" representation that can be converted to other forms to support data export and download
+  * Extracts metadata from files to support metadata viewing (markdown) and styling (mapbox-geostats/tilejson)
+  * Monitors size of datasets uploaded and enforces a limit on upload size and total uploaded bytes on a per-project basis.
+  * Keeps data private and only accessible from www.seasketch.org
+  * Deletes data representations from cloud storage if deleted from a project
+
+
+## Upload processing 
+
 ```mermaid
 sequenceDiagram
 participant Client
