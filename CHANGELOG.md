@@ -1,3 +1,10 @@
+# July 19, 2023
+
+Spatial uploads now use GraphQL subscriptions to get updates on the progress of data processing, and handling of updates has been split into two separate graphile-worker tasks. For the end-user, this means:
+
+  * The system is more robust, handling multiple open tabs better and it is not vulnerable to failure during server updates or crashes
+  * It's faster and more responsive, showing progress bars more accurately. Small uploads should be processed noticeably faster.
+
 # July 17, 2023
 
 The spatial data upload handling system has been improved to address some long-standing annoyances.
