@@ -20,8 +20,8 @@ participant Client
 participant G as GraphQL API
 participant D as Database
 participant W as Graphile Worker
-participant AWS Lambda
-participant Cloudflare R2
+participant Lambda as AWS Lambda
+participant R2 as Cloudflare R2
 Client->>G: createDataUpload mutation
 G->>D: creates record in data_uploads
 G-->>Client: DataUpload with presignedUploadUrl
