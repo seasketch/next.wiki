@@ -20,8 +20,8 @@ participant Client
 participant G as GraphQL API
 participant D as Database
 participant W as Graphile Worker
-participant Lambda
-participant R2
+participant AWS Lambda
+participant Cloudflare R2
 Client->>G: createDataUpload mutation
 G->>D: creates record in data_uploads
 G-->>Client: DataUpload with presignedUploadUrl
@@ -35,13 +35,13 @@ loop
     Lambda-->>D: Updates db with progress while processing
 end
 Lambda->>R2: Stores outputs (pmtiles, etc)
-Lambda->>W: Returns status, resources, metadata, and geostats
+Lambda->>W: lambda calls processDataUploadOutputs worker task
 W->>D: Creates data_layer, data_source, and table_of_contents_items
 loop
-    Client-->>G: UploadManager polls for upload processing state
+    Client-->>G: DataUploadManager is uses GraphQL subscription to monitor task state
 end
 G-->>Client: receives upload status
-Client->>G: Fetches new table of contents
+Client->>G: Fetches new table of contents & displays layers
 ```
 
 ## Resources Created
