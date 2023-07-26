@@ -1,3 +1,19 @@
+# July 25, 2023
+
+### Raster upload support!
+Admins can now upload raster data as geotiff to be included as overlays in their SeaSketch projects. These files are processed into image tiles hosted on tiles.seasketch.org. Drag & drop any geotiff to the overlays list to get started. 
+
+### mapbox-gl-style code editor improvements
+Autocomplete in the code editor now shows options for [Expression](https://docs.mapbox.com/mapbox-gl-js/style-spec/expressions/) names when appropriate. When using a ["get", "property-name"] expression it will also show a list of valid properties that are valid for the current data source. This should make it much easier to author styles without going back to uploaded data to lookup column names.
+
+<img width="1023" alt="Screenshot 2023-07-25 at 1 22 17 PM" src="https://github.com/seasketch/next/assets/511063/8a20debc-e8aa-4f39-a230-6a33f33f4019">
+
+<img width="975" alt="Screenshot 2023-07-25 at 1 19 51 PM" src="https://github.com/seasketch/next/assets/511063/2fa50ff9-212b-492f-aa43-f1bf3b921a2d">
+
+
+#### Bug fixes
+  * The server now prevents setting layer names to blank spaces. This was possible previously and would result in a layer that could not be clicked on for editing.
+
 # July 19, 2023
 
 Spatial uploads now use GraphQL subscriptions to get updates on the progress of data processing, and handling of updates has been split into two separate graphile-worker tasks. For the end-user, this means:
