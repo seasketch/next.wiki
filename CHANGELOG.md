@@ -11,7 +11,7 @@ Autocomplete in the code editor now shows options for [Expression](https://docs.
 <img width="975" alt="Screenshot 2023-07-25 at 1 19 51 PM" src="https://github.com/seasketch/next/assets/511063/2fa50ff9-212b-492f-aa43-f1bf3b921a2d">
 
 
-#### Bug fixes
+### Bug fixes
   * The server now prevents setting layer names to blank spaces. This was possible previously and would result in a layer that could not be clicked on for editing.
 
 # July 19, 2023
