@@ -5,6 +5,7 @@ Users will now be warned when they upload spatial data files which are recognize
   * Instruction will be given to create a zipped shapefile if files with known extensions are detected (.shp, .dbf, .prj)
   * Users uploading image files such as .png and .jpg will be encouraged to instead use geotiff
   * Files such as .docx and .xls will receive warnings
+
 These warnings won't prevent upload, but give the user an opportunity to cancel and find the correct file.
 
 # July 25, 2023
