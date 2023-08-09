@@ -1,3 +1,16 @@
+# Aug 9, 2023
+
+### Cartography interface improvements
+
+The GLStyleEditor has been majorly improved with features that should make it much easier to author styles.
+
+  * Autocomplete supports even more properties, and fills in placeholder values for tricky inputs like colors.
+  * Hovering over property names, enum values, and expressions will trigger a documentation popup. No more going back-and-forth to the mapbox documentation site!
+  * A new toolbar with View and Edit menus. You can now easily zoom to a layer extent and hide other layers while editing.
+  * The Edit menu supports inserting entire layers, with options customized for the particular dataset being edited. This is a much easier way to begin creating styles rather than building up a layer from scratch.
+
+
+
 # July 26, 2023
 
 ### Data upload improvements
