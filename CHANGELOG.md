@@ -9,6 +9,8 @@ The GLStyleEditor has been majorly improved with features that should make it mu
   * A new toolbar with View and Edit menus. You can now easily zoom to a layer extent and hide other layers while editing.
   * The Edit menu supports inserting entire layers, with options customized for the particular dataset being edited. This is a much easier way to begin creating styles rather than building up a layer from scratch.
 
+<img width="845" alt="Screenshot 2023-08-09 at 2 03 08 PM" src="https://github.com/seasketch/next/assets/511063/b917d0c2-3463-449e-9d65-912845891648">
+
 
 
 # July 26, 2023
