@@ -1,3 +1,12 @@
+# Aug 14, 2023
+
+### Sketch Class cartography tool
+
+The GLStyleEditor has been enhanced to support editing styles associated with Sketch Classes. This includes new add-layer actions to style the sketch based on Multiple Choice field values and a mini map to preview changes. The MPA template Sketch Class has also been improved to make use of labels, zoom, and designation-dependent styles.
+
+<img width="718" alt="Screenshot 2023-08-14 at 2 41 25 PM" src="https://github.com/seasketch/next/assets/511063/f5e9b70b-a4e3-467e-9e8f-a6ba7f063c76">
+
+
 # Aug 9, 2023
 
 ### Cartography interface improvements
