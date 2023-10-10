@@ -1,3 +1,11 @@
+# Oct 10, 2023
+
+Measurement tools are now available on both the homepage map and in surveys. On the homepage, this tool can be accessed from the gear button under the map controls. From surveys, the basemap selector has new tools options when open.
+
+<img width="936" alt="Screenshot 2023-10-10 at 1 17 11 PM" src="https://github.com/seasketch/next/assets/511063/98bef9a0-b3d5-4268-a543-0bb5b73065b5">
+
+
+
 # Aug 14, 2023
 
 ### Sketch Class cartography tool
