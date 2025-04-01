@@ -16,7 +16,7 @@ Data Library entries can take many forms. There is a _taxonomy_ of these items, 
 
 ## Table of Contents Items
 
-In the case of our first use-case, NOAA Coral Reef Watch provides a set of layers as NetCDF files (+ a kml) which are updated on a web directory approximately data. The general pattern supporting this Data Library item is as follows.
+In the case of our first use-case, NOAA Coral Reef Watch provides a set of layers as NetCDF files (+ a kml) which are updated on a web directory approximately daily. The general pattern supporting this Data Library item is as follows.
 
   1. A folder, containing table of contents items representing each of these layers is manually created in the *superuser* project. This includes creating the initial cartography, metadata, attribution, and interactivity.
   2. Manually in the database, table_of_contents_items.data_library_template_id is set on each item with a unique identifier, such as "CRW_ROOT" for the root folder, and "CRW_BAA" for the BAA (bleaching alert level) layer.
